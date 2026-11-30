@@ -174,10 +174,10 @@ A single `*` can span several parts of the URL, including `/`. For example, `htt
 Use **Regex** when the rule is more specific than "any value", for example a payment ID that is always digits:
 
 ```text
-^https://api\.example\.com/api/v1/payments/config\?identifier=\d+$
+https://api\.example\.com/api/v1/payments/config\?identifier=\d+
 ```
 
-In a regex, characters such as `.` and `?` have special meanings, so escape them with `\` to match them as written. Start the pattern with `^` and end it with `$` to match the whole URL.
+A regex must match the whole URL, not just part of it, so `payments/config` alone does not match the call above. In a regex, characters such as `.` and `?` have special meanings, so escape them with `\` to match them as written.
 
 ### How a Run Picks the Call
 
