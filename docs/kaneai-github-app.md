@@ -131,9 +131,9 @@ It works in three ways:
 
 The result comment gives the verdict, the tests and the policy result, and the evidence pack opens from the pull request, so nobody has to leave GitHub. The app signs in with GitHub OIDC, so no keys are stored in your repository.
 
-<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-ask.gif').default} alt="A developer asks @kane-cli does this break the cart? on a pull request and Kane CLI starts the impacted tests" className="doc_img"/>
+<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-ask.webp').default} alt="A developer asks @kane-cli does this break the cart? on a pull request and Kane CLI starts the impacted tests" className="doc_img"/>
 
-<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-result.gif').default} alt="The result comment on the pull request: verdict, failing test, policy gates and checks" className="doc_img"/>
+<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-result.webp').default} alt="The result comment on the pull request: verdict, failing test, policy gates and checks" className="doc_img"/>
 
 ---
 
@@ -346,7 +346,7 @@ A check or a run is work that outlasts the reply. Kane CLI says it has started, 
 
 When Kane CLI's conversation can't be reached, or the repository links no project, Kane CLI falls back to simple word rules: `help`; `go ahead`, `run` or `rerun` (with `fail` for the failed tests); `check`, `impact`, `break` or `affect`. Any other comment gets a short "couldn't read that" reply. Replies made this way carry the note *kane's reader was unavailable; matched by keywords*.
 
-<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-followup.gif').default} alt="Asking @kane-cli why the shopping-bag test failed and getting the root cause in the thread" className="doc_img"/>
+<img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-followup.webp').default} alt="Asking @kane-cli why the shopping-bag test failed and getting the root cause in the thread" className="doc_img"/>
 
 <img loading="lazy" src={require('../assets/images/kaneai-github-app/gh-followup.png').default} alt="Reply that explains the failed step, with the current picture and next asks" className="doc_img"/>
 
